@@ -58,7 +58,7 @@
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=javascript,cs" />
+  <img src="https://skillicons.dev/icons?i=javascript,c" />
 </p>
 
 ### 🔧 Tools & Technologies
