@@ -95,11 +95,11 @@
 
 | Project | Technology Stack |
 |---------|-----------------|
-| 💊 Online Medical Store | MongoDB, Express.js, React.js, Node.js |
 | 🌐 Personal Portfolio Website | React.js, JavaScript, CSS |
 | 🔐 Signup & Login Dashboard | React.js, Material UI, Node.js, MongoDB |
 | 📋 MERN CRUD Application | React.js, Node.js, Express.js, MongoDB |
 | 🖼️ Image Upload Application | React.js, Express.js, Multer, MongoDB |
+| 💊 Online Medical Store | ASP.NET MVC |
 
 ---
 
